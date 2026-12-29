@@ -15,6 +15,8 @@ I build **Python backends and full-stack web apps**, and I like projects where s
 ![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?logo=pytorch&logoColor=white)
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white)
 
+---
+
 #### 🚀 Featured projects
 
 **[CodeGuard AI](https://github.com/MohammadSaqlain124/codeguard-ai)**: plagiarism evidence system for student code · [Live](https://codeguard-web-fa15.onrender.com)
